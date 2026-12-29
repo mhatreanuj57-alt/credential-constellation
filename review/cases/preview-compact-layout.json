@@ -1,0 +1,8 @@
+{
+  "topic": "Preview",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Open the second credential",
+  "expect": "The preview belongs to the selected entry",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
