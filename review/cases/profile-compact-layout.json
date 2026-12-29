@@ -1,0 +1,8 @@
+{
+  "topic": "Profile",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Inspect the profile image and career direction",
+  "expect": "The identity and learning goals are presented together",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
