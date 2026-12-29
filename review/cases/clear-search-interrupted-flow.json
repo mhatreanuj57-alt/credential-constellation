@@ -1,0 +1,8 @@
+{
+  "topic": "Clear search",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Remove a query with no matches",
+  "expect": "The full list returns",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
