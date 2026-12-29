@@ -1,0 +1,8 @@
+{
+  "topic": "Provider search",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Filter by the second provider",
+  "expect": "Only matching provider entries remain",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
