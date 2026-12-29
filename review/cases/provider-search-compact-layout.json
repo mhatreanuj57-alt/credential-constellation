@@ -1,0 +1,8 @@
+{
+  "topic": "Provider search",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Filter by the second provider",
+  "expect": "Only matching provider entries remain",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
