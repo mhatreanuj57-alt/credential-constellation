@@ -1,0 +1,8 @@
+{
+  "topic": "Profile",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Inspect the profile image and career direction",
+  "expect": "The identity and learning goals are presented together",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
