@@ -1,0 +1,8 @@
+{
+  "topic": "Clear search",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Remove a query with no matches",
+  "expect": "The full list returns",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
