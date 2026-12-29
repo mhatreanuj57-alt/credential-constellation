@@ -1,0 +1,8 @@
+{
+  "topic": "Biography",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Navigate to the learner introduction",
+  "expect": "Education and introduction text are readable",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
