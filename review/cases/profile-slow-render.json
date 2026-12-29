@@ -1,0 +1,8 @@
+{
+  "topic": "Profile",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Inspect the profile image and career direction",
+  "expect": "The identity and learning goals are presented together",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
