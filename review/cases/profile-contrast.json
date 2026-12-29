@@ -1,0 +1,8 @@
+{
+  "topic": "Profile",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Inspect the profile image and career direction",
+  "expect": "The identity and learning goals are presented together",
+  "variant": "Contrast",
+  "verify": "Inspect the result in grayscale. Make sure status is identifiable without relying on color alone."
+}
