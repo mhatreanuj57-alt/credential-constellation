@@ -1,0 +1,8 @@
+{
+  "topic": "Journey",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Compare two dated milestones",
+  "expect": "Dates are associated with the right events",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
