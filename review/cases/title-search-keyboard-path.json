@@ -1,0 +1,8 @@
+{
+  "topic": "Title search",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Enter part of one credential title",
+  "expect": "The matching credential remains visible",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
