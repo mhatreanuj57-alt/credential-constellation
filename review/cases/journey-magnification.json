@@ -1,0 +1,8 @@
+{
+  "topic": "Journey",
+  "setup": "Local credential archive with two distinct sample providers",
+  "exercise": "Compare two dated milestones",
+  "expect": "Dates are associated with the right events",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
