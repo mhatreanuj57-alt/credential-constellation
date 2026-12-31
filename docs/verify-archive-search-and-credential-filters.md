@@ -17,3 +17,9 @@ Confirm the active filter agrees with the URL and the visible cards are certific
 Visit /badges and search for a provider represented in multiple categories.
 
 Verify badges from that provider remain visible without importing unrelated certificates.
+
+## Check the milestone archive
+
+Open /milestones on a narrow screen and scroll through the final row.
+
+Confirm the last entry remains reachable and is labeled as a milestone.
