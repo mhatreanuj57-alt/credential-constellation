@@ -17,3 +17,9 @@ Keep completion and issue dates distinct if both appear on the document.
 Select an entry whose source supplies no date.
 
 Confirm the interface labels it as undated rather than substituting an upload timestamp.
+
+## Compare thumbnail and full image
+
+Open two records from the same provider in succession.
+
+Verify the second full-size image matches its title and identifier after loading finishes.
