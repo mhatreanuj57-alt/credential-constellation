@@ -5,3 +5,9 @@
 Open a credential preview and compare its provider with the name printed on the source document.
 
 Record discrepancies separately from abbreviations used on compact cards.
+
+## Check document dates
+
+Compare the preview date and learning journey position with the issue date on the certificate.
+
+Keep completion and issue dates distinct if both appear on the document.
