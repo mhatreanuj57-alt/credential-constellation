@@ -11,3 +11,9 @@ Record discrepancies separately from abbreviations used on compact cards.
 Compare the preview date and learning journey position with the issue date on the certificate.
 
 Keep completion and issue dates distinct if both appear on the document.
+
+## Handle undated records
+
+Select an entry whose source supplies no date.
+
+Confirm the interface labels it as undated rather than substituting an upload timestamp.
