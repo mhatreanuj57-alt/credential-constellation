@@ -23,3 +23,9 @@ Confirm the interface labels it as undated rather than substituting an upload ti
 Open two records from the same provider in succession.
 
 Verify the second full-size image matches its title and identifier after loading finishes.
+
+## Check keyboard return after preview
+
+Open a card with the keyboard and dismiss the preview.
+
+Focus should return to that card so the next Tab reaches its neighbor.
