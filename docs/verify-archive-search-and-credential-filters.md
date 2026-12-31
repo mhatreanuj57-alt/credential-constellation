@@ -23,3 +23,9 @@ Verify badges from that provider remain visible without importing unrelated cert
 Open /milestones on a narrow screen and scroll through the final row.
 
 Confirm the last entry remains reachable and is labeled as a milestone.
+
+## Recover from an empty query result
+
+Search for a unique nonexistent title and then clear the search.
+
+Compare the restored count with the initial filtered count to detect hidden search state.
