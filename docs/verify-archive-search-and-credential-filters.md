@@ -11,3 +11,9 @@ Confirm both searches include the same record even if the surrounding results di
 Open /certificates directly in a new browser tab.
 
 Confirm the active filter agrees with the URL and the visible cards are certificates.
+
+## Check the badge collection
+
+Visit /badges and search for a provider represented in multiple categories.
+
+Verify badges from that provider remain visible without importing unrelated certificates.
